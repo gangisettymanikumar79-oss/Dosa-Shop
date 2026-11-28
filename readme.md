@@ -2,4 +2,4 @@
 
 ## plain-dosa
 * Dosa butter add
-* oil 
+* light oil 
