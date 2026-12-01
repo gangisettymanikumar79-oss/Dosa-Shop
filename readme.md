@@ -13,7 +13,7 @@
 ## Egg Dosa
 * Dosa butter
 * oil
-* 2 Eggs
+* 6 Eggs
 
 
 
