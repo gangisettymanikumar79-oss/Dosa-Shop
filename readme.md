@@ -15,10 +15,13 @@
 * oil
 * 2 Eggs
 
-<!-- ## Masala DOSA
+## Masala DOSA
 * Dosa Batter
 * Oil
-* Aloo Masala -->
+* Aloo Masala
+
+
+
 
 
 
