@@ -3,3 +3,16 @@
 ## plain-dosa
 * Dosa butter add
 * light oil 
+
+
+## Karam Dosa
+* Dosa Batter
+* Oil
+* Erra Karam
+
+## Egg Dosa
+* Dosa butter
+
+
+
+
